@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "snow-control": {
+      "command": "${PLUGIN_ROOT}/bin/SnowMcpServer.exe",
+      "args": [
+        "--html",
+        "${PLUGIN_ROOT}/ui/app.html",
+        "--state",
+        "${PLUGIN_DATA}/state.json"
+      ],
+      "tools": {
+        "snow_panel": {
+          "eager": true
+        },
+        "snow_inline_button": {
+          "eager": true
+        },
+        "snow_action": {
+          "eager": true
+        }
+      }
+    }
+  }
+}

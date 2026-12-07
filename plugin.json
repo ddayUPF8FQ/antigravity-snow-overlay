@@ -1,0 +1,14 @@
+{
+  "name": "snow-overlay",
+  "displayName": "窗口飘雪 (Snow Overlay)",
+  "version": "1.0.0",
+  "description": "为 Antigravity 窗口提供全窗口透明飘雪特效，并在左侧边栏、右侧辅助面板及对话中提供雪花样式交互开关按钮。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "显示窗口飘雪的雪花开关按钮",
+    "把窗口飘雪调成漫天飞雪模式",
+    "关闭窗口飘雪特效"
+  ],
+  "homepage": "https://github.com/ddayUPF8FQ/antigravity-snow-overlay",
+  "repository": "https://github.com/ddayUPF8FQ/antigravity-snow-overlay"
+}
